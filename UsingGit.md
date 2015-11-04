@@ -25,7 +25,7 @@ How often should you commit your code?  As often as you like - the more frequent
 
 # Remote Repository #
 
-Git allows for remote repositories.  There are many ways to use this feature, but the simplest is to keep a central repository which contains the main code base, and which is the basis for all local repositories.  In our case, Google Code is the central repository.
+Git allows for remote repositories.  There are many ways to use this feature, but the simplest is to keep a central repository which contains the main code base, and which is the basis for all local repositories.  In our case, GitHub is the central repository.
 
 When you **commit** your code, you're saving a snapshot of your code to your local repository.  In order for others to see your changes, you  **push** the changes from your local repository to the central repository.  Your changes will now be visible to everyone else.
 
@@ -69,7 +69,7 @@ Now what will happen when I try to pull in your changes?  This is a **merge conf
 
 ### Resolving conflicts: ###
 
-Git, TortoiseGit and EGit provide some tools to assist with merging.
+Git, TortoiseGit and Eclipse Git provide some tools to assist with merging.
 
 TortoiseGit provides a relatively easy way to manage and resolve conflicts.  Use **TortoiseGit > Check for modifications**.  Any files with conflicts should show up in red text.  Double-click the file you want to resolve, and TortoiseGit will bring up a window that lets you resolve the conflicts.  When you're done, make sure to save your changes, and mark them as resolved when the tool asks you.
 
@@ -81,7 +81,7 @@ There are a couple steps you can take to minimize the pain of merging:
 
 <ul><li>Pull and push often.  This will keep your code more closely in sync with the remote repository, and may avoid some merge conflicts.  (Of course, you should still only push when you want your code exposed to others.)</li></ul>
 
-<h1>Branches #
+# Branches #
 
 Loosely speaking, "branches" means different copies of the code which originated from a same point, but have their own unique changes.  This is the case whenever two people are making code changes from a common starting point.  Those changes will eventually be merged back into the main code stream, and thus could be considered to be "branches".
 
@@ -110,6 +110,7 @@ A suggested tag naming convention for code versions used in competitions would b
 <year><event>_<match_spec>
 ```
 where `<year>` is the FRC season, `<event>` is the event code as used by FIRST (see [frclinks.com](http://frclinks.com) for a full list), and `<match_spec>` may be one of the following:
+
 | **Type of match** | **spec** |
 |:------------------|:---------|
 | Qualification match | qm#      |
@@ -119,4 +120,4 @@ where `<year>` is the FRC season, `<event>` is the event code as used by FIRST (
 
 For example, at the 2013 Sacramento Regional (Davis, CA), Qualification match 32 would be "2013casa\_qm32"; the second match of quarterfinal 3 would be "2013casa\_qf3m2"; etc.
 
-(This is the same format as used on [The Blue Alliance](http://www.thebluealliance.com/team/1388), for example.)
+(This format has been used by others, so you may see it elsewhere.)
