@@ -6,7 +6,7 @@ The following is from http://git-scm.com/book/en/v2/Customizing-Git-Git-Configur
 
 Note that instructions are given for using the git command line.  You may also be able to specify these settings during installation (for example, Git for Windows) or through a GUI interface (for example, TortoiseGit).
 
-  * **Note:** These change may or may not apply to eGit.  It's possible that settings above apply to eGit - or that eGit uses its own settings.  _This needs to be verified - and this comment needs to be updated._
+  * **Note:** These change may or may not apply to Eclipse Git.  It's possible that settings above apply to Eclipse Git - or that Eclipse Git uses its own settings.  _This needs to be verified - and this comment needs to be updated._
 
 # Details #
 
